@@ -132,15 +132,3 @@ DistilBERT is released under Apache-2.0; SST-2 is distributed via the Hugging Fa
 for research use. The classifier is a research prototype trained on English movie-review snippets and is not
 suitable for consequential decisions.
 
-## 8. Use of AI tools
-
-AI assistance (Claude, Anthropic) was used to write and debug the code in this repository. All code was
-run, tested and checked by the author.
-
-## References
-
-[1] S.-Y. Liu et al., "DoRA: Weight-Decomposed Low-Rank Adaptation," ICML, 2024.
-[2] E. J. Hu et al., "LoRA: Low-Rank Adaptation of Large Language Models," arXiv:2106.09685, 2021.
-[3] T. Salimans and D. P. Kingma, "Weight Normalization," arXiv:1602.07868, 2016.
-[4] V. Sanh et al., "DistilBERT, a distilled version of BERT," arXiv:1910.01108, 2019.
-[5] R. Socher et al., "Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank," EMNLP, 2013.
