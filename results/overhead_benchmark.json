@@ -1,0 +1,32 @@
+{
+ "size": 2000,
+ "epochs": 3,
+ "reps": 3,
+ "runtimes_s": {
+  "dora_no_penalty": [
+   44.19,
+   39.19,
+   37.27
+  ],
+  "anchored_with_diagnostic": [
+   46.17,
+   46.31,
+   45.18
+  ],
+  "anchored_without_diagnostic": [
+   41.08,
+   41.13,
+   42.05
+  ]
+ },
+ "fastest_s": {
+  "dora_no_penalty": 37.27,
+  "anchored_with_diagnostic": 45.18,
+  "anchored_without_diagnostic": 41.08
+ },
+ "overhead_vs_dora_pct": {
+  "dora_no_penalty": 0.0,
+  "anchored_with_diagnostic": 21.2,
+  "anchored_without_diagnostic": 10.2
+ }
+}

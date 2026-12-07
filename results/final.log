@@ -1,0 +1,60 @@
+{'method': 'dora', 'size': 500, 'lr': 0.0005, 'dropout': 0.1, 'lam': 0.0, 'mean_dev_f1': 0.8605726212109696, 'n_seeds': 2}
+{'method': 'dora_anchor', 'size': 500, 'lr': 0.0005, 'dropout': 0.0, 'lam': 0.0, 'mean_dev_f1': 0.8536997657145295, 'n_seeds': 2}
+{'method': 'dora_zero', 'size': 500, 'lr': 0.0005, 'dropout': 0.0, 'lam': 1000.0, 'mean_dev_f1': 0.8560847768828284, 'n_seeds': 2}
+{'method': 'lora', 'size': 500, 'lr': 0.0005, 'dropout': 0.05, 'lam': 0.0, 'mean_dev_f1': 0.8596597775971127, 'n_seeds': 2}
+{'method': 'dora', 'size': 1000, 'lr': 0.0005, 'dropout': 0.2, 'lam': 0.0, 'mean_dev_f1': 0.8689679640774703, 'n_seeds': 2}
+{'method': 'dora_anchor', 'size': 1000, 'lr': 0.0005, 'dropout': 0.0, 'lam': 1000.0, 'mean_dev_f1': 0.866870679429026, 'n_seeds': 2}
+{'method': 'dora_zero', 'size': 1000, 'lr': 0.0005, 'dropout': 0.0, 'lam': 1000.0, 'mean_dev_f1': 0.8694458089046865, 'n_seeds': 2}
+{'method': 'lora', 'size': 1000, 'lr': 0.0005, 'dropout': 0.2, 'lam': 0.0, 'mean_dev_f1': 0.8699830729580489, 'n_seeds': 2}
+{'method': 'dora', 'size': 2000, 'lr': 0.0005, 'dropout': 0.2, 'lam': 0.0, 'mean_dev_f1': 0.884380723448394, 'n_seeds': 2}
+{'method': 'dora_anchor', 'size': 2000, 'lr': 0.0005, 'dropout': 0.0, 'lam': 10.0, 'mean_dev_f1': 0.880883346634751, 'n_seeds': 2}
+{'method': 'dora_zero', 'size': 2000, 'lr': 0.0005, 'dropout': 0.0, 'lam': 10.0, 'mean_dev_f1': 0.8840052799330843, 'n_seeds': 2}
+{'method': 'lora', 'size': 2000, 'lr': 0.0005, 'dropout': 0.2, 'lam': 0.0, 'mean_dev_f1': 0.8854119709045498, 'n_seeds': 2}
+final|frozen|n500|lr0.0002|do0|lam0|s101  dev=0.7753  held-out F1=0.7907
+final|lora|n500|lr0.0005|do0.05|lam0|s101  dev=0.8541  held-out F1=0.8494
+final|dora|n500|lr0.0005|do0.1|lam0|s101  dev=0.8540  held-out F1=0.8482
+C:\Users\mubas\Downloads\ML\Part2_DoRA_Anchoring\dora_anchor\train.py:101: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  init_pen = float(magnitude_penalty(dora_mods, kind)) if kind else None
+final|dora_anchor|n500|lr0.0005|do0|lam0|s101  dev=0.8516  held-out F1=0.8518
+final|dora_zero|n500|lr0.0005|do0|lam1000|s101  dev=0.8564  held-out F1=0.8577
+final|frozen|n500|lr0.0002|do0|lam0|s202  dev=0.8102  held-out F1=0.8105
+final|lora|n500|lr0.0005|do0.05|lam0|s202  dev=0.8618  held-out F1=0.8462
+final|dora|n500|lr0.0005|do0.1|lam0|s202  dev=0.8616  held-out F1=0.8541
+final|dora_anchor|n500|lr0.0005|do0|lam0|s202  dev=0.8580  held-out F1=0.8565
+final|dora_zero|n500|lr0.0005|do0|lam1000|s202  dev=0.8590  held-out F1=0.8542
+final|frozen|n500|lr0.0002|do0|lam0|s303  dev=0.8055  held-out F1=0.8131
+final|lora|n500|lr0.0005|do0.05|lam0|s303  dev=0.8534  held-out F1=0.8493
+final|dora|n500|lr0.0005|do0.1|lam0|s303  dev=0.8572  held-out F1=0.8480
+final|dora_anchor|n500|lr0.0005|do0|lam0|s303  dev=0.8628  held-out F1=0.8555
+final|dora_zero|n500|lr0.0005|do0|lam1000|s303  dev=0.8616  held-out F1=0.8589
+final|frozen|n1000|lr0.0002|do0|lam0|s101  dev=0.8234  held-out F1=0.8199
+final|lora|n1000|lr0.0005|do0.2|lam0|s101  dev=0.8665  held-out F1=0.8681
+final|dora|n1000|lr0.0005|do0.2|lam0|s101  dev=0.8651  held-out F1=0.8692
+final|dora_anchor|n1000|lr0.0005|do0|lam1000|s101  dev=0.8755  held-out F1=0.8657
+final|dora_zero|n1000|lr0.0005|do0|lam1000|s101  dev=0.8787  held-out F1=0.8589
+final|frozen|n1000|lr0.0002|do0|lam0|s202  dev=0.8295  held-out F1=0.8199
+final|lora|n1000|lr0.0005|do0.2|lam0|s202  dev=0.8715  held-out F1=0.8612
+final|dora|n1000|lr0.0005|do0.2|lam0|s202  dev=0.8715  held-out F1=0.8612
+final|dora_anchor|n1000|lr0.0005|do0|lam1000|s202  dev=0.8618  held-out F1=0.8578
+final|dora_zero|n1000|lr0.0005|do0|lam1000|s202  dev=0.8706  held-out F1=0.8520
+final|frozen|n1000|lr0.0002|do0|lam0|s303  dev=0.8272  held-out F1=0.8256
+final|lora|n1000|lr0.0005|do0.2|lam0|s303  dev=0.8748  held-out F1=0.8727
+final|dora|n1000|lr0.0005|do0.2|lam0|s303  dev=0.8748  held-out F1=0.8715
+final|dora_anchor|n1000|lr0.0005|do0|lam1000|s303  dev=0.8654  held-out F1=0.8667
+final|dora_zero|n1000|lr0.0005|do0|lam1000|s303  dev=0.8653  held-out F1=0.8588
+final|frozen|n2000|lr0.0002|do0|lam0|s101  dev=0.8394  held-out F1=0.8176
+final|lora|n2000|lr0.0005|do0.2|lam0|s101  dev=0.8766  held-out F1=0.8715
+final|dora|n2000|lr0.0005|do0.2|lam0|s101  dev=0.8780  held-out F1=0.8624
+final|dora_anchor|n2000|lr0.0005|do0|lam10|s101  dev=0.8809  held-out F1=0.8670
+final|dora_zero|n2000|lr0.0005|do0|lam10|s101  dev=0.8809  held-out F1=0.8635
+final|frozen|n2000|lr0.0002|do0|lam0|s202  dev=0.8394  held-out F1=0.8165
+final|lora|n2000|lr0.0005|do0.2|lam0|s202  dev=0.8732  held-out F1=0.8681
+final|dora|n2000|lr0.0005|do0.2|lam0|s202  dev=0.8732  held-out F1=0.8692
+final|dora_anchor|n2000|lr0.0005|do0|lam10|s202  dev=0.8731  held-out F1=0.8669
+final|dora_zero|n2000|lr0.0005|do0|lam10|s202  dev=0.8773  held-out F1=0.8703
+final|frozen|n2000|lr0.0002|do0|lam0|s303  dev=0.8372  held-out F1=0.8188
+final|lora|n2000|lr0.0005|do0.2|lam0|s303  dev=0.8817  held-out F1=0.8669
+final|dora|n2000|lr0.0005|do0.2|lam0|s303  dev=0.8817  held-out F1=0.8681
+final|dora_anchor|n2000|lr0.0005|do0|lam10|s303  dev=0.8734  held-out F1=0.8599
+final|dora_zero|n2000|lr0.0005|do0|lam10|s303  dev=0.8813  held-out F1=0.8575

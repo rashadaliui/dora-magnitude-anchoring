@@ -1,0 +1,31 @@
+{
+  "train_raw": 67349,
+  "removed_exact_overlap_with_heldout": 0,
+  "removed_within_train_duplicates": 371,
+  "dev_size": 1000,
+  "heldout_size": 872,
+  "subset_sizes": {
+    "2000": 2000,
+    "1000": 1000,
+    "500": 500
+  },
+  "subset_positive_rate": {
+    "2000": 0.5575,
+    "1000": 0.557,
+    "500": 0.556
+  },
+  "dev_positive_rate": 0.557,
+  "heldout_positive_rate": 0.5091743119266054,
+  "subset_mean_words": {
+    "2000": 9.3915,
+    "1000": 9.351,
+    "500": 9.398
+  },
+  "heldout_mean_words": 19.548165137614678,
+  "subphrase_overlap_with_heldout_(>=3 words)": {
+    "2000": 5,
+    "1000": 4,
+    "500": 1
+  },
+  "nested": true
+}
